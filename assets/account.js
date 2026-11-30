@@ -185,7 +185,7 @@
 
     function signOut(msg, bad) {
       var gone = S.pass;
-      S.pass = null; S.exp = 0; S.email = '';
+      S.pass = null; S.exp = 0; S.email = ''; lastShown = null;
       if (forget(gone)) mark(false);
       if (S.timer) { win.clearTimeout(S.timer); S.timer = null; }
       clearNode($('acc-devices'));
@@ -218,7 +218,11 @@
       show('acc-login', false); show('acc-view', true);
     }
 
+    var lastShown = null;  // the account as last drawn: the polling after a payment draws again only when something changed
     function render(acc) {
+      var key = JSON.stringify(acc);
+      if (key === lastShown) return;
+      lastShown = key;
       $('acc-mail').textContent = maskEmail(acc.email);
       var box = $('acc-status');
       clearNode(box);
@@ -274,7 +278,7 @@
           if (WAIT > 0 && !hasSiteSub(r.data)) {
             WAIT -= 1; waiting = true; say(T.wait_pay);
             win.setTimeout(function () { if (S.pass) loadAccount(); }, 3000);
-          } else if (waiting) { waiting = false; WAIT = 0; say(''); }
+          } else if (waiting) { waiting = false; WAIT = 0; if ($('acc-msg').textContent === T.wait_pay) say(''); }
         } else { WAIT = 0; waiting = false; say(errText(r), true); }
       });
     }

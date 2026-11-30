@@ -1,6 +1,7 @@
 (function(){var SUP=["en", "ru", "es", "pt", "fr", "de", "tr", "ar", "hi", "id", "ja", "ko", "zh"],K='gv_lang',s=null;
 try{(function(){var D=document.documentElement,tm=null;
-function left(){var e=null;try{e=sessionStorage.getItem('gv_web_exp')}catch(x){}
+function left(){var e=null,p=null;try{e=sessionStorage.getItem('gv_web_exp');p=sessionStorage.getItem('gv_web_pass')}catch(x){}
+if(!p||p.length>4096||!/^w1\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$/.test(p))return 0;
 if(!e||!/^[0-9]{1,12}$/.test(e))return 0;var ms=Number(e)*1000-Date.now()-30000;return ms>0&&ms<=3630000?ms:0}
 function mark(){var ms=left();if(tm){clearTimeout(tm);tm=null}
 if(ms){D.setAttribute('data-gv-in','');tm=setTimeout(mark,ms)}else D.removeAttribute('data-gv-in')}

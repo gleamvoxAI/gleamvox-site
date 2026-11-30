@@ -33,9 +33,12 @@
     var P = win.Paddle;
     if (!P || !P.Initialize) { say('no_script', true); backLink.hidden = false; return; }
     var done = false, timer = null;
-    var $ = function (id) { return doc.getElementById(id); };
+    // an old page from the cache may lack the card: a missing element is a harmless stub, the Paddle form still opens
+    var STUB = { hidden: false, textContent: '', setAttribute: function () {}, getAttribute: function () { return null; }, addEventListener: function () {} };
+    var $ = function (id) { return doc.getElementById(id) || STUB; };
     var CHECK = 'M14 25l7 7 14-15', CROSS = 'M16 16l16 16M32 16L16 32';
-    var accHref = $('pay-go').getAttribute('href');
+    var accHref = $('pay-go').getAttribute('href') || '';
+    function on(id, f) { $(id).addEventListener('click', f); }
     function stopTimer() { if (timer !== null) { win.clearInterval(timer); timer = null; } }
     // success / "not completed" card instead of the form page (Paddle closes its own form: Paddle.Checkout.close)
     function card(ok, title, sub) {
@@ -53,7 +56,7 @@
       tick();
       timer = win.setInterval(function () {
         n -= 1;
-        if (n <= 0) { stopTimer(); win.location.assign($('pay-go').getAttribute('href')); } else tick();
+        if (n <= 0) { stopTimer(); if ($('pay-go').getAttribute('href')) win.location.assign($('pay-go').getAttribute('href')); } else tick();
       }, 1000);
     }
     function success(data) {
@@ -62,8 +65,8 @@
       card(true, items.length ? (trial ? T.ok_trial : T.ok_paid) : T.ok_generic, T.ok_mail);
       countdown();
     }
-    $('pay-stay').addEventListener('click', function () { stopTimer(); $('pay-card-count').textContent = ''; $('pay-stay').hidden = true; });
-    $('pay-retry').addEventListener('click', function () {
+    on('pay-stay', function () { stopTimer(); $('pay-card-count').textContent = ''; $('pay-stay').hidden = true; });
+    on('pay-retry', function () {
       $('pay-card').hidden = true; $('pay-main').hidden = false; done = false;
       try { P.Checkout.open({ transactionId: txn }); say('opening'); } catch (e) { win.location.reload(); }
     });
