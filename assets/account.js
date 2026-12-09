@@ -58,7 +58,8 @@
     return root.btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   }
 
-  // A URL from the server may be opened only if it is https and is our payment page or a Paddle page.
+  // A URL from the server may be opened only if it is https and is our payment page, a Polar page (web-polar-1: hosted
+  // checkout and customer portal on *.polar.sh) or a Paddle page (kept for the Paddle mode of the server).
   // Our payment page is opened in the language of this page (/ru/pay/ ...). Anything else -> null.
   function safeUrl(u, site, lang, kind) {
     var x;
@@ -69,6 +70,7 @@
       if (lang !== 'en') x.pathname = '/' + lang + '/pay/';
       return x.href;
     }
+    if (/^([a-z0-9-]+\.)*polar\.sh$/.test(x.hostname)) return x.href;
     if (/^([a-z0-9-]+\.)*paddle\.(com|net)$/.test(x.hostname)) return x.href;
     return null;
   }
@@ -360,14 +362,15 @@
     function checkout(plan) {
       if (S.busy) return;
       busy(true); say(T.opening_pay);
-      call('POST', '/v1/pay/checkout', { plan: plan }).then(function (r) { busy(false); open(r, 'checkout', T.opening_pay); });
+      // lang: Polar sends the person back to /<lang>/pay/ of this language after the payment
+      call('POST', '/v1/pay/checkout', { plan: plan, lang: LANG }).then(function (r) { busy(false); open(r, 'checkout', T.opening_pay); });
     }
     $('acc-buy-m').addEventListener('click', function () { checkout('monthly'); });
     $('acc-buy-y').addEventListener('click', function () { checkout('yearly'); });
     $('acc-portal').addEventListener('click', function () {
       if (S.busy) return;
       busy(true); say(T.opening_portal);
-      call('GET', '/v1/pay/portal').then(function (r) { busy(false); open(r, 'portal', T.opening_portal); });
+      call('GET', '/v1/pay/portal?lang=' + encodeURIComponent(LANG)).then(function (r) { busy(false); open(r, 'portal', T.opening_portal); });
     });
     // web-logout-1: "Sign out" forgets the pass at once, then asks the server to revoke it (POST /v1/auth/web/logout),
     // so a copy of the pass stops working before its hour is over. The page never waits for the answer.

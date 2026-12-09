@@ -6,6 +6,10 @@
 // (Paddle: "test_…" sandbox, "live_…" live); there are no secrets on this page. Texts go on the page only with textContent.
 // web-session-1: this page never reads the web pass (it does not need it): "Back to the account" is a plain link, the account
 // page takes the pass kept in this tab by itself. Paddle.js could technically read the session storage of the tab here (WEB_PAY.md 5б).
+// web-polar-1 (data-provider="polar"): the payment itself is on Polar's own page (hosted checkout); Polar sends the person
+// back here: success_url /pay/?done=1, its "back" button /pay/?back=1 (docs/design/WEB_PAY_POLAR.md). No outside script
+// is loaded in this mode; the page only shows our card and goes on to the account. Access is opened by the webhook, never by
+// this page (Polar: "Fulfill access from the webhook, not from the success_url redirect").
 (function (root) {
   'use strict';
   var TXN = /^txn_[a-z0-9]{26}$/;
@@ -15,6 +19,16 @@
     var all;
     try { all = new root.URLSearchParams(String(search || '')).getAll('_ptxn'); } catch (e) { return null; }
     return all.length === 1 && TXN.test(all[0]) ? all[0] : null;
+  }
+
+  // Polar mode: exactly one done=1 -> 'done', exactly one back=1 -> 'back', anything else -> null
+  function parseReturn(search) {
+    var q;
+    try { q = new root.URLSearchParams(String(search || '')); } catch (e) { return null; }
+    var d = q.getAll('done'), b = q.getAll('back');
+    if (d.length === 1 && d[0] === '1' && !b.length) return 'done';
+    if (b.length === 1 && b[0] === '1' && !d.length) return 'back';
+    return null;
   }
 
   function fill(s, v) { return String(s).replace(/\{(\w+)\}/g, function (m, k) { return v && v[k] !== undefined ? String(v[k]) : m; }); }
@@ -27,12 +41,8 @@
     var msg = doc.getElementById('pay-msg'), err = doc.getElementById('pay-err'), backLink = doc.getElementById('pay-back');
     // progress and success -> #pay-msg (role=status), errors -> #pay-err (role=alert); the other one is emptied
     function say(k, bad) { msg.textContent = bad ? '' : T[k]; err.textContent = bad ? T[k] : ''; }
-    if (!token) { say('closed'); return; }
-    var txn = parseTxn(win.location.search);
-    if (!txn) { say('no_txn'); backLink.hidden = false; return; }
-    var P = win.Paddle;
-    if (!P || !P.Initialize) { say('no_script', true); backLink.hidden = false; return; }
-    var done = false, timer = null;
+    var provider = main.getAttribute('data-provider') || 'paddle';
+    var done = false, timer = null, txn = null, P = null;
     // an old page from the cache may lack the card: a missing element is a harmless stub, the Paddle form still opens
     var STUB = { hidden: false, textContent: '', setAttribute: function () {}, getAttribute: function () { return null; }, addEventListener: function () {} };
     var $ = function (id) { return doc.getElementById(id) || STUB; };
@@ -59,6 +69,13 @@
         if (n <= 0) { stopTimer(); if ($('pay-go').getAttribute('href')) win.location.assign($('pay-go').getAttribute('href')); } else tick();
       }, 1000);
     }
+    function polar() {
+      if (main.getAttribute('data-open') !== '1') { say('closed'); return; }
+      var r = parseReturn(win.location.search);
+      if (r === 'done') { card(true, T.ok_generic, T.ok_mail); countdown(); }
+      else if (r === 'back') { card(false, T.unfinished, T.unfinished_sub); }
+      else { say('no_txn'); backLink.hidden = false; }
+    }
     function success(data) {
       var items = data && Array.isArray(data.items) ? data.items : [], trial = false;
       for (var k = 0; k < items.length; k++) if (items[k] && items[k].trial_period) trial = true;
@@ -66,6 +83,17 @@
       countdown();
     }
     on('pay-stay', function () { stopTimer(); $('pay-card-count').textContent = ''; $('pay-stay').hidden = true; });
+    if (provider === 'polar') {
+      // "Try again": a Polar session is started from the account (plan choice), not from here
+      on('pay-retry', function () { if (accHref) win.location.assign(accHref); });
+      polar();
+      return;
+    }
+    if (!token) { say('closed'); return; }
+    txn = parseTxn(win.location.search);
+    if (!txn) { say('no_txn'); backLink.hidden = false; return; }
+    P = win.Paddle;
+    if (!P || !P.Initialize) { say('no_script', true); backLink.hidden = false; return; }
     on('pay-retry', function () {
       $('pay-card').hidden = true; $('pay-main').hidden = false; done = false;
       try { P.Checkout.open({ transactionId: txn }); say('opening'); } catch (e) { win.location.reload(); }
@@ -98,7 +126,7 @@
     }
   }
 
-  var api = { parseTxn: parseTxn, start: start };
+  var api = { parseTxn: parseTxn, parseReturn: parseReturn, start: start };
   if (typeof root.__gvPayTest === 'function') { root.__gvPayTest(api); return; }
   start(root.document, root);
 })(this);
