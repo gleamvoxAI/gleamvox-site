@@ -87,6 +87,10 @@ button:disabled{opacity:.6;cursor:default}
 .dbtns{display:flex;gap:12px}
 .dbtns span{flex:1;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;font-weight:600}
 .dbtns .g{background:var(--gold);color:var(--gold-fg)}.dbtns .o{border:1px solid var(--outline);color:var(--fg)}
+.faq details{max-width:780px;border-bottom:1px solid var(--div)}
+.faq summary{cursor:pointer;padding:14px 0;font-weight:600}
+.faq summary::marker{color:var(--gold)}
+.faq details p{margin:0 0 16px;color:var(--fg2)}
 .oss{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;padding-block:40px}
 .oss h2{font-size:28px;margin:0 0 6px}.oss p{margin:0;color:var(--fg2);max-width:760px}
 /* pricing */
