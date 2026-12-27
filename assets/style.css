@@ -7,6 +7,7 @@
 /* Gleamvox site: dark style of the keyboard (site-design-1). Fonts: Manrope (headings) and Inter (text), local files, SIL OFL. */
 :root{--bg:#0D0E12;--bg2:#121319;--card:#17181E;--line:#23252D;--field:#1E1F25;--key:#2A2B31;--outline:#4A4D58;--div:#34363F;--fg:#F2F2F4;--fg2:#C9CBD3;--muted:#A3A6B0;--gold:#F4C542;--gold-fg:#17140A;--gold-h:#FFD968;--bad:#FF8A80;color-scheme:dark}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans CJK SC","Noto Sans CJK JP","Noto Sans CJK KR","Noto Sans Arabic","Noto Sans Devanagari",sans-serif}
 h1,h2,h3,.brand,.price{font-family:Manrope,Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans CJK SC","Noto Sans CJK JP","Noto Sans CJK KR","Noto Sans Arabic","Noto Sans Devanagari",sans-serif}
 a{color:var(--gold)}a:hover{color:var(--gold-h)}
@@ -16,17 +17,17 @@ a{color:var(--gold)}a:hover{color:var(--gold-h)}
 /* header */
 header{border-bottom:1px solid var(--line);background:var(--bg)}
 header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;padding-block:14px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:var(--fg);text-decoration:none}.brand:hover{color:var(--fg)}
+.brand{display:flex;min-height:44px;align-items:center;gap:10px;font-weight:800;font-size:22px;color:var(--fg);text-decoration:none}.brand:hover{color:var(--fg)}
 .brand img{width:36px;height:36px;border-radius:9px}
 nav{display:flex;flex-wrap:wrap;gap:4px 24px;flex:1}
-nav a{color:var(--fg2);text-decoration:none;font-size:16px;font-weight:500;padding:10px 0;min-height:44px;display:inline-flex;align-items:center}nav a:hover,nav a[aria-current]{color:var(--gold)}
+nav a{min-width:44px;color:var(--fg2);text-decoration:none;font-size:16px;font-weight:500;padding:10px 0;min-height:44px;display:inline-flex;align-items:center}nav a:hover,nav a[aria-current]{color:var(--gold)}
 .hright{display:flex;align-items:center;gap:12px}
 details.lang{position:relative}
 details.lang summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;border:1px solid var(--line);border-radius:14px;padding:0 14px;font-size:15px;color:var(--fg2);background:var(--bg)}
 details.lang summary .ic{width:18px;height:18px}
 details.lang summary::-webkit-details-marker{display:none}
 details.lang ul{position:absolute;inset-inline-end:0;z-index:9;margin:6px 0 0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--div);border-radius:14px;max-height:70vh;overflow:auto;min-width:11em}
-details.lang li a{display:block;padding:9px 12px;border-radius:8px;color:var(--fg);text-decoration:none;font-size:15px}
+details.lang li a{display:flex;align-items:center;min-height:44px;padding:9px 12px;border-radius:8px;color:var(--fg);text-decoration:none;font-size:15px}
 details.lang li a:hover,details.lang li a[aria-current]{background:var(--field)}
 /* buttons */
 .btn,.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:14px;font:600 18px/1.2 Inter,system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
@@ -119,18 +120,19 @@ button:disabled{opacity:.6;cursor:default}
 .links .btn2{min-height:44px;font-size:16px;padding:0 20px}
 /* text pages */
 main.doc{max-width:760px;padding:48px 24px 72px}
-main.doc h1{font-size:40px;line-height:1.15;font-weight:800;margin:0 0 8px}
+main.doc h1{font-size:40px;line-height:1.15;font-weight:800;margin:0 0 8px;overflow-wrap:anywhere}
 main.doc h2{font-size:26px;font-weight:700;margin:32px 0 12px}
 main.doc .upd{color:var(--muted);margin:0 0 24px;font-size:15px}
 main.doc p,main.doc li{margin:0 0 14px;color:var(--fg2)}
 main.doc strong{color:var(--fg)}
 main.doc ul,main.doc ol{margin:0 0 14px;padding-inline-start:24px}main.doc li{margin:0 0 8px}
 .alt{color:var(--muted);font-size:15px}
+.alt a,.links-line a,main.doc a[href="/"],main.doc a[href^="mailto:"]{display:inline-flex;align-items:center;min-height:44px;min-width:44px;max-width:100%;overflow-wrap:anywhere}
 .soon{color:var(--muted)}
 [hidden]{display:none!important}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .row label{flex-basis:100%;font-weight:600;color:var(--fg)}
-input{font:inherit;color:var(--fg);background:var(--field);border:1px solid var(--div);border-radius:14px;padding:12px 14px;min-height:48px;min-width:0;flex:1 1 220px}
+input{font:inherit;color:var(--fg);background:var(--field);border:1px solid var(--muted);border-radius:14px;padding:12px 14px;min-height:48px;min-width:0;flex:1 1 220px}
 .msg{font-weight:600;margin:0 0 16px}.msg.bad{color:var(--bad)}
 /* an empty message stays in the page (live regions inside display:none may not be read aloud), it only takes no space */
 .msg:empty,.msg.box:empty{margin:0;padding:0;background:none}
@@ -161,7 +163,7 @@ main.acc-page{max-width:960px;margin:0 auto;padding:48px 24px 72px}
 .msg.box{background:var(--field);border-radius:14px;padding:14px 16px;color:var(--fg)}.msg.box.bad{color:var(--bad)}
 .acc-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin:0 0 24px}
 .acc-top h1{font-size:40px;line-height:1.15;font-weight:800;margin:0 0 6px}
-.who{margin:0;color:var(--fg2)}.who strong{color:var(--fg)}
+.who{margin:0;color:var(--fg2);overflow-wrap:anywhere}.who strong{color:var(--fg)}
 .acc-page .card{margin:0 0 20px}
 .acc-page .card h2{font-size:22px;font-weight:700;margin:0 0 12px}
 .stat h2.eyebrow{font:600 15px/1.3 Inter,system-ui,sans-serif;margin:0 0 12px}
@@ -173,7 +175,7 @@ main.acc-page{max-width:960px;margin:0 auto;padding:48px 24px 72px}
 .plans.two{grid-template-columns:1fr 1fr;margin-top:8px}
 .plan h3{font-size:20px;font-weight:700;margin:0 0 12px;color:var(--fg2)}
 .plan button{width:100%}
-.links-line{margin:0 0 28px}.links-line a{display:inline-flex;align-items:center;min-height:44px}
+.links-line{margin:0 0 28px}
 .acc-page .btn,.acc-page .btn2{min-height:48px}
 .warn{border:1px solid var(--bad);border-radius:18px;padding:14px 18px;margin:12px 0}
 .devs{list-style:none;padding:0}.devs li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:10px 0;border-bottom:1px solid var(--line)}.devs li button{margin-inline-start:auto}
@@ -182,7 +184,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);color:var(--muted)
 footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
 footer h2{font:700 16px/1.3 Manrope,Inter,sans-serif;color:var(--fg);margin:0 0 12px}
 footer ul{list-style:none;margin:0;padding:0}footer li{margin:0 0 4px}
-footer a{color:var(--fg2);text-decoration:none;display:inline-block;padding:6px 0}footer a:hover{color:var(--gold)}
+footer a{color:var(--fg2);text-decoration:none;display:inline-flex;align-items:center;min-width:44px;min-height:44px;padding:6px 0}footer a:hover{color:var(--gold)}
 footer p{margin:0 0 6px}
 @media(max-width:1000px){
 .hero{grid-template-columns:1fr;padding-block:40px}
@@ -201,3 +203,9 @@ header nav{order:3;flex-basis:100%;gap:0 20px}
 .btns .btn,.btns .btn2{flex:1 1 100%}
 footer .wrap{grid-template-columns:1fr}
 }
+
+footer .guides{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 28px;border-top:1px solid var(--div);padding-top:16px}
+main.landing h1{margin-bottom:20px;text-wrap:balance}
+main.landing .btns{margin-block:24px}
+main.landing .btn{white-space:normal;text-align:center;padding:12px 18px}
+main.landing,footer .guides li{overflow-wrap:anywhere}

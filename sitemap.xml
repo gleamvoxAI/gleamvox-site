@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://gleamvox.com/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -15,7 +15,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -30,7 +30,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -45,7 +45,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -60,7 +60,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -75,7 +75,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -90,7 +90,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -105,7 +105,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/ru/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/ru/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -120,7 +195,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/ru/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ru/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -135,7 +210,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/ru/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ru/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -150,7 +225,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/ru/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ru/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -165,7 +240,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/ru/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ru/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -180,7 +255,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/ru/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ru/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -195,7 +270,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/ru/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ru/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -210,7 +285,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/es/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ru/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/ru/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/ru/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/ru/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/ru/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/es/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -225,7 +375,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/es/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/es/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -240,7 +390,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/es/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/es/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -255,7 +405,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/es/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/es/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -270,7 +420,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/es/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/es/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -285,7 +435,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/es/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/es/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -300,7 +450,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/es/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/es/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -315,7 +465,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/pt/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/es/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/es/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/es/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/es/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/es/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/pt/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -330,7 +555,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/pt/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/pt/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -345,7 +570,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/pt/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/pt/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -360,7 +585,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/pt/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/pt/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -375,7 +600,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/pt/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/pt/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -390,7 +615,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/pt/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/pt/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -405,7 +630,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/pt/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/pt/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -420,7 +645,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/fr/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/pt/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/pt/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/pt/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/pt/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/pt/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/fr/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -435,7 +735,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/fr/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/fr/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -450,7 +750,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/fr/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/fr/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -465,7 +765,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/fr/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/fr/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -480,7 +780,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/fr/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/fr/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -495,7 +795,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/fr/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/fr/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -510,7 +810,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/fr/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/fr/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -525,7 +825,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/de/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/fr/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/fr/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/fr/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/fr/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/fr/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/de/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -540,7 +915,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/de/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/de/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -555,7 +930,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/de/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/de/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -570,7 +945,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/de/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/de/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -585,7 +960,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/de/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/de/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -600,7 +975,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/de/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/de/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -615,7 +990,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/de/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/de/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -630,7 +1005,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/tr/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/de/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/de/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/de/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/de/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/de/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/tr/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -645,7 +1095,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/tr/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/tr/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -660,7 +1110,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/tr/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/tr/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -675,7 +1125,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/tr/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/tr/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -690,7 +1140,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/tr/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/tr/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -705,7 +1155,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/tr/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/tr/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -720,7 +1170,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/tr/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/tr/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -735,7 +1185,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/ar/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/tr/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/tr/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/tr/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/tr/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/tr/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/ar/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -750,7 +1275,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/ar/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ar/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -765,7 +1290,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/ar/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ar/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -780,7 +1305,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/ar/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ar/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -795,7 +1320,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/ar/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ar/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -810,7 +1335,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/ar/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ar/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -825,7 +1350,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/ar/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ar/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -840,7 +1365,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/hi/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ar/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/ar/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/ar/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/ar/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/ar/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/hi/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -855,7 +1455,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/hi/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/hi/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -870,7 +1470,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/hi/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/hi/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -885,7 +1485,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/hi/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/hi/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -900,7 +1500,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/hi/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/hi/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -915,7 +1515,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/hi/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/hi/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -930,7 +1530,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/hi/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/hi/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -945,7 +1545,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/id/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/hi/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/hi/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/hi/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/hi/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/hi/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/id/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -960,7 +1635,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/id/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/id/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -975,7 +1650,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/id/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/id/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -990,7 +1665,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/id/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/id/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -1005,7 +1680,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/id/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/id/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -1020,7 +1695,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/id/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/id/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -1035,7 +1710,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/id/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/id/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -1050,7 +1725,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/ja/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/id/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/id/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/id/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/id/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/id/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/ja/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -1065,7 +1815,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/ja/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ja/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -1080,7 +1830,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/ja/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ja/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -1095,7 +1845,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/ja/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ja/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -1110,7 +1860,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/ja/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ja/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -1125,7 +1875,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/ja/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ja/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -1140,7 +1890,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/ja/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ja/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -1155,7 +1905,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/ko/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ja/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/ja/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/ja/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/ja/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/ja/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/ko/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -1170,7 +1995,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/ko/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ko/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -1185,7 +2010,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/ko/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ko/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -1200,7 +2025,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/ko/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ko/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -1215,7 +2040,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/ko/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ko/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -1230,7 +2055,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/ko/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ko/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -1245,7 +2070,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/ko/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ko/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -1260,7 +2085,82 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
-<url><loc>https://gleamvox.com/zh/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/ko/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/ko/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/ko/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/ko/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/ko/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
+<url><loc>https://gleamvox.com/zh/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/"/>
@@ -1275,7 +2175,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/"/></url>
-<url><loc>https://gleamvox.com/zh/pricing/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/zh/pricing/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/pricing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/pricing/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/pricing/"/>
@@ -1290,7 +2190,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/pricing/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/pricing/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/pricing/"/></url>
-<url><loc>https://gleamvox.com/zh/refund/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/zh/refund/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/refund/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/refund/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/refund/"/>
@@ -1305,7 +2205,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/refund/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/refund/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/refund/"/></url>
-<url><loc>https://gleamvox.com/zh/privacy/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/zh/privacy/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/privacy/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/privacy/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/privacy/"/>
@@ -1320,7 +2220,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/privacy/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/privacy/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/privacy/"/></url>
-<url><loc>https://gleamvox.com/zh/terms/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/zh/terms/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/terms/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/terms/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/terms/"/>
@@ -1335,7 +2235,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/terms/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/terms/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/terms/"/></url>
-<url><loc>https://gleamvox.com/zh/support/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/zh/support/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/support/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/support/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/support/"/>
@@ -1350,7 +2250,7 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/support/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/support/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/support/"/></url>
-<url><loc>https://gleamvox.com/zh/delete-data/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://gleamvox.com/zh/delete-data/</loc><lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/delete-data/"/>
@@ -1365,4 +2265,79 @@
 <xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/delete-data/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/delete-data/"/></url>
+<url><loc>https://gleamvox.com/zh/voice-typing/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/voice-typing/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/voice-typing/"/></url>
+<url><loc>https://gleamvox.com/zh/car-bluetooth/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/car-bluetooth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/car-bluetooth/"/></url>
+<url><loc>https://gleamvox.com/zh/gboard-alternative/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/gboard-alternative/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/gboard-alternative/"/></url>
+<url><loc>https://gleamvox.com/zh/desktop/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/desktop/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/desktop/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/desktop/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/desktop/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/desktop/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/desktop/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/desktop/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/desktop/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/desktop/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/desktop/"/></url>
+<url><loc>https://gleamvox.com/zh/faq/</loc><lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://gleamvox.com/faq/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://gleamvox.com/ru/faq/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://gleamvox.com/es/faq/"/>
+<xhtml:link rel="alternate" hreflang="pt" href="https://gleamvox.com/pt/faq/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://gleamvox.com/fr/faq/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://gleamvox.com/de/faq/"/>
+<xhtml:link rel="alternate" hreflang="tr" href="https://gleamvox.com/tr/faq/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://gleamvox.com/ar/faq/"/>
+<xhtml:link rel="alternate" hreflang="hi" href="https://gleamvox.com/hi/faq/"/>
+<xhtml:link rel="alternate" hreflang="id" href="https://gleamvox.com/id/faq/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://gleamvox.com/ja/faq/"/>
+<xhtml:link rel="alternate" hreflang="ko" href="https://gleamvox.com/ko/faq/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gleamvox.com/zh/faq/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gleamvox.com/faq/"/></url>
 </urlset>
